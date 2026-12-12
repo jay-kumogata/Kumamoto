@@ -1,17 +1,17 @@
 # Kumamoto
 
-Prospective games and demos.<br>
+Games and demos.<br>
 [HspNote in 2020](hsp/doc/200724_HspNote.md),
 [AsteroidsNote in 2021](haskell/doc/210427_AsteroidsNote.md) and
 [GamesNote in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 and 2025](research/GamesNote.md) are here.
 
-### Prospective games
+### Games
 
 |No.|Date|Title|Platform|Content|
 |---|----|----|---------|-------|
 |1|2021-08-28|[asteroids](haskell/asteroids)|Haskell|<img src="haskell/asteroids/screenshots/asteroids01.png" width="160"> <img src="haskell/asteroids/screenshots/asteroids02.png" width="160">|
 
-## Prospective demos
+## Demos
 
 |No.|Date|Title|Platform|Content|
 |---|----|----|---------|-------|
