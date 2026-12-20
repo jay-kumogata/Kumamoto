@@ -19,6 +19,7 @@ Games and demos.<br>
 |2|2026-01-16|[venus](pyxel/venus)|Pyxel|<img src="pyxel/venus/screenshots/venus01.png" width="160">|
 |3|2026-09-22|[jellyfish](pyxel/jellyfish)|Pyxel|<img src="pyxel/jellyfish/screenshots/jellyfish01.gif" width="160">|
 |4|2026-10-01|[rendezvous](pyxel/rendezvous)|Pyxel|<img src="pyxel/rendezvous/screenshots/rendezvous01.gif" width="160">|
+|5|2026-12-20|[typhoon](pyxel/typhoon)|Pyxel|<img src="pyxel/typhoon/screenshots/typhoon01.gif" width="160">|
 
 ## Miscellaneous
 
