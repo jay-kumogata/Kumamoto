@@ -3,9 +3,9 @@
 ## Introduction
 
 It is a Typhoon demo.
-I ported Mr. @yuruyuau's [Bubble Universe](https://x.com/yuruyurau/status/1226846058728177665)to Pyxel/Python. 
+I ported Mr. @yuruyuau's [Bubble Universe](https://x.com/yuruyurau/status/1226846058728177665) to Pyxel/Python. 
 
-<img src="./screenshots/typhoon01.gif" width="144"> 
+<img src="./screenshots/typhoon01.gif" width="288"> 
 
 ## How to Run
 
