@@ -4,7 +4,7 @@
 
 A qix game.
 
-<img src="screenshots/qix01.gif" width=320 />
+<img src="screenshots/qix01.gif" width=320 /> <img src="screenshots/qix02.gif" width=320 />
 
 ## How to Play
 
