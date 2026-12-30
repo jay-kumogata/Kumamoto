@@ -130,8 +130,6 @@ Pyxel版Qixをリリースしました．これは，Gemini君とお話をして
 ただ，色味はどうしても生成AI風なので，落ち着いた感じに修正しています．
 [リンク](https://kitao.dev/pyxel/launcher/?run=jay-kumogata.Kumamoto.pyxel.qix.qix)🔗から遊べます．
 
-<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix03.gif" width=320 />
-<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix02.gif" width=320 />
-<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix01.gif" width=320 />
+<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix03.gif" width=320 /> <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix02.gif" width=320 /> <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix01.gif" width=320 />
 
 以上
