@@ -3,6 +3,7 @@
 #
 # Dec 25, 2026 ver.1 (Geminiで自動生成)
 # Dec 29, 2026 ver.2 (オリジナルに色を近づけた)
+# Dec 31, 2026 ver.3 (UIを変更)
 #
 # -*- coding: utf-8 -*-
 import pyxel
@@ -378,20 +379,20 @@ class QixGame:
 
         # 上部UIバー
         pyxel.rect(0, 0, W, self.top_margin, 1)
-        pyxel.text(3, 2, f"SC:{self.score:06d}", 7)
-        pyxel.text(58, 2, f"ST:{self.stage}", 10)
-        pyxel.text(85, 2, f"{self.percent:.0f}%/75%", 10)
-        pyxel.text(132, 2, f"LIFE:{self.lives}", 7)
+        pyxel.text(6, 2, f"Score:{self.score:06d}", 7)
+        #pyxel.text(58, 2, f"ST:{self.stage}", 10)
+        pyxel.text(72, 2, f"{self.percent:.0f}%/75%", 10)
+        pyxel.text(128, 2, f"Life:{self.lives}", 7)
 
         # 状態メッセージ
         if self.game_over:
             pyxel.rect(35, 50, 90, 20, 1)
             pyxel.rectb(35, 50, 90, 20, 10)
-            pyxel.text(41, 57, "GAME OVER [R]:RETRY", 10)
+            pyxel.text(41, 57, "Game Over [R]:Retry", 10)
         elif self.stage_clear:
             pyxel.rect(28, 50, 104, 20, 1)
             pyxel.rectb(28, 50, 104, 20, 10)
-            pyxel.text(38, 57, "STAGE CLEAR [SPACE]", 10)
+            pyxel.text(38, 57, f"Stage Clear [Space]", 10)
 
 QixGame()
             
