@@ -132,4 +132,8 @@ Pyxel版Qixをリリースしました．これは，Gemini君とお話をして
 
 <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix01.gif" width=320 /> <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix02.gif" width=320 /> <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/qix/screenshots/qix03.gif" width=320 />
 
+### 2026-12-31
+
+一昨日リリースしたQixのUIを若干修正しました．
+
 以上
